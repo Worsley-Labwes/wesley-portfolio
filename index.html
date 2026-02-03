@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Wesley Kipkorir - Software Engineer & Cloud Enthusiast. Building innovative solutions with JavaScript, React, and cloud technologies." />
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+    <!-- Critical CSS -->
+    <link rel="stylesheet" href="./src/style.css" />
+
+    <!-- Non-critical CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript><link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" /></noscript>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" /></noscript>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript><link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css" /></noscript>
+
+    <!-- Fonts -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Quicksand:wght@300;400;500;600;700&family=Ubuntu:wght@300;400;500;700&display=swap"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Quicksand:wght@300;400;500;600;700&family=Ubuntu:wght@300;400;500;700&display=swap" /></noscript>
+
+    <!-- Favicon -->
+    <link rel="icon" href="./src/assets/logo.svg" type="image/svg+xml" />
+
+    <title>Wesley Kipkorir | Software Engineer</title>
+  </head>
+  <body>
+    <div id="tsparticles"></div>
+    <div class="bg-animation">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-btn" class="toggle-switch fixed z-[100] right-2 top-4">
+      <div class="stars">
+        <span class="star star1"></span>
+        <span class="star star2"></span>
+        <span class="star star3"></span>
+        <span class="star star4"></span>
+        <span class="star star5"></span>
+        <span class="star star6"></span>
+      </div>
+      <div class="sun"></div>
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+      <div class="moon"></div>
+    </button>
+
+    <!-- Menu Toggle for Mobile -->
+    <button class="menu-toggle" id="menuToggle">
+      <span class="line line1"></span>
+      <span class="line line2"></span>
+      <span class="line line3"></span>
+    </button>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+      <div class="loader-logo">
+        <img src="./src/assets/logo.svg" alt="Wesley Kipkorir Logo" />
+      </div>
+      <div class="loader-brand">WESLEY KIPKORIR</div>
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <div class="loader-text">Loading your experience...</div>
+      <div class="loader-percentage" id="percentage">0%</div>
+    </div>
+
+    <!-- Header with animated logo -->
+    <header class="flex items-center justify-center gap-3 mt-[40px] w-[75%] z-[10] relative right-0 ml-[25%]" data-aos="fade-down" data-aos-duration="800" data-aos-easing="ease-in-out">
+      <div class="divider h-[2px] w-[40%]"></div>
+      <div class="logo-container w-[100px] h-[100px] rounded-full flex items-center justify-center">
+        <img src="./src/assets/logo.svg" alt="WK Logo" class="w-[80px] h-[80px]" />
+      </div>
+      <div class="divider h-[2px] w-[40%]"></div>
+    </header>
+
+    <!-- Navigation Sidebar -->
+    <nav class="neu-sidebar">
+      <ul class="neu-nav-container" data-aos="fade-right" data-aos-duration="800" data-aos-easing="ease-in-out">
+        <li class="neu-nav-item">
+          <a href="#home" class="neu-link active">
+            <svg class="neu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M9 22V12h6v10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Home</span>
+          </a>
+        </li>
+
+        <li class="neu-nav-item">
+          <a href="#about" class="neu-link">
+            <svg class="neu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="12" cy="7" r="4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>About</span>
+          </a>
+        </li>
+
+        <li class="neu-nav-item">
+          <a href="#resume" class="neu-link">
+            <svg class="neu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Resume</span>
+          </a>
+        </li>
+
+        <li class="neu-nav-item">
+          <a href="#projects" class="neu-link">
+            <svg class="neu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <rect x="3" y="3" width="7" height="7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="14" y="3" width="7" height="7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="14" y="14" width="7" height="7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="3" y="14" width="7" height="7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Projects</span>
+          </a>
+        </li>
+
+        <li class="neu-nav-item">
+          <a href="#services" class="neu-link">
+            <svg class="neu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Services</span>
+          </a>
+        </li>
+
+        <li class="neu-nav-item">
+          <a href="#contact" class="neu-link">
+            <svg class="neu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M22 6l-10 7L2 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Contact</span>
+          </a>
+        </li>
+
+        <!-- Social Icons -->
+        <li class="neu-social-section">
+          <div class="neu-social-container">
+            <a href="https://x.com/worsley_KE" class="neu-social-icon" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+              </svg>
+            </a>
+            <a href="https://github.com/Worsley-Labwes" class="neu-social-icon" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.32.1-2.75 0 0 .84-.27 2.75 1.05.8-.23 1.65-.34 2.5-.34.85 0 1.7.12 2.5.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.8-4.57 5.05.36.32.68.95.68 1.92 0 1.39-.01 2.51-.01 2.85 0 .27.18.58.69.48A10.01 10.01 0 0022 12.26C22 6.58 17.52 2 12 2z" />
+              </svg>
+            </a>
+
+            <a href="https://www.instagram.com/worsley_labwes" class="neu-social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" stroke="var(--light-bg)" stroke-width="2" fill="none" />
+                <circle cx="17.5" cy="6.5" r="1.5" stroke="var(--light-bg)" stroke-width="1" fill="none" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/wesley-kipkorir-46a568266" class="neu-social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="https://wa.me/254745764368" class="neu-social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
+      <i class="uil uil-arrow-up"></i>
+    </button>
+
+    <!-- Main Content -->
+    <main class="w-[75%] right-0 top-0 relative ml-[25%]">
+      <!-- HOME SECTION -->
+      <section id="home" class="flex items-center justify-center z-[10] relative mt-[20px] mb-[40px] w-[90%] home_section mx-auto" data-aos="fade-up" data-aos-duration="500" data-aos-easing="linear">
+        <div class="info flex flex-col w-[60%]">
+          <h1>WESLEY<b>KIPKORIR</b></h1>
+          <h3>Software Engineer & Cloud Enthusiast</h3>
+          <p class="title flex justify-left items-center w-[90%] gap-5">
+            <span class="divider h-[2px] w-[70px] mt-[10px]"></span>
+            <span id="dynamic" class="dynamic mt-[10px]">Building Digital Solutions</span>
+          </p>
+          <p class="my_vibe">
+            Passionate about transforming ideas into powerful digital experiences. Specializing in software development, cloud engineering, and innovative web solutions.
+          </p>
+
+          <div class="cta-buttons flex justify-left items-center gap-5 mt-[20px]">
+            <a href="#projects" class="cta-primary">View My Work</a>
+            <a href="#contact" class="cta-secondary">
+              Get In Touch
+              <svg class="button__icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M14.2199 21.9352C13.0399 21.9352 11.3699 21.1052 10.0499 17.1352L9.32988 14.9752L7.16988 14.2552C3.20988 12.9352 2.37988 11.2652 2.37988 10.0852C2.37988 8.91525 3.20988 7.23525 7.16988 5.90525L15.6599 3.07525C17.7799 2.36525 19.5499 2.57525 20.6399 3.65525C21.7299 4.73525 21.9399 6.51525 21.2299 8.63525L18.3999 17.1252C17.0699 21.1052 15.3999 21.9352 14.2199 21.9352ZM7.63988 7.33525C4.85988 8.26525 3.86988 9.36525 3.86988 10.0852C3.86988 10.8052 4.85988 11.9052 7.63988 12.8252L10.1599 13.6652C10.3799 13.7352 10.5599 13.9152 10.6299 14.1352L11.4699 16.6552C12.3899 19.4352 13.4999 20.4252 14.2199 20.4252C14.9399 20.4252 16.0399 19.4352 16.9699 16.6552L19.7999 8.16525C20.3099 6.62525 20.2199 5.36525 19.5699 4.71525C18.9199 4.06525 17.6599 3.98525 16.1299 4.49525L7.63988 7.33525Z" />
+                <path d="M10.11 14.7052C9.92005 14.7052 9.73005 14.6352 9.58005 14.4852C9.29005 14.1952 9.29005 13.7152 9.58005 13.4252L13.16 9.83518C13.45 9.54518 13.93 9.54518 14.22 9.83518C14.51 10.1252 14.51 10.6052 14.22 10.8952L10.64 14.4852C10.5 14.6352 10.3 14.7052 10.11 14.7052Z" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="home__scroll">
+            <a href="#about" class="home__scroll-button button--flex flex justify-left items-center mt-[10px]">
+              <svg class="home__scroll-mouse" width="32px" height="32px" viewBox="0 0 247 390" xmlns="http://www.w3.org/2000/svg" style="fill-rule: evenodd; clip-rule: evenodd; stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 1.5;">
+                <style>
+                  .wheel {
+                    animation: scroll 2s ease infinite;
+                  }
+                  @keyframes scroll {
+                    0% { transform: translateY(0); }
+                    30% { transform: translateY(3.75rem); }
+                  }
+                </style>
+                <path class="wheel" d="M123.359,79.775l0,72.843" style="fill: none; stroke: currentColor; stroke-width: 20px;" />
+                <path d="M236.717,123.359c0,-62.565 -50.794,-113.359 -113.358,-113.359c-62.565,0 -113.359,50.794 -113.359,113.359l0,143.237c0,62.565 50.794,113.359 113.359,113.359c62.564,0 113.358,-50.794 113.358,-113.359l0,-143.237Z" style="fill: none; stroke: currentColor; stroke-width: 20px;" />
+              </svg>
+              <span class="home__scroll-name">Scroll Down</span>
+              <i class="uil uil-arrow-down home__scroll-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="home_img flex items-center justify-center w-[40%]">
+          <img src="./src/assets/wesley.jpg" alt="Wesley Kipkorir" loading="eager" fetchpriority="high" />
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section class="about_section flex flex-col justify-center relative mb-[40px] w-[90%] mx-auto" id="about" data-aos="fade-left" data-aos-duration="500" data-aos-easing="linear">
+        <div class="about_head flex w-[100%] justify-left items-center gap-5">
+          <h1 class="AH1">About Me</h1>
+          <span class="divider h-[2px] w-[70%] mt-[10px]"></span>
+        </div>
+        <p class="AH2 self-center">Here's a little about me and what I do.</p>
+        
+        <div class="main_about grid">
+          <div class="profile-card">
+            <div class="profile-pic">
+              <img src="./src/assets/wesley.jpg" alt="Wesley Kipkorir" loading="lazy" />
+            </div>
+
+            <div class="profile-info">
+              <h4>KIPKORIR WESLEY</h4>
+              <p>Software Engineer & Cloud Enthusiast</p>
+            </div>
+
+            <div class="profile-contact">
+              <div class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-width="2" />
+                  <path d="M22 6l-10 7L2 6" stroke-width="2" />
+                </svg>
+                <span class="contact-text"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="681f0d1b040d114603011803071a011a46030118280f05090104460b0705">[email&#160;protected]</a></span>
+              </div>
+
+              <div class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke-width="2" />
+                </svg>
+                <span class="contact-text">+254 704 237 762</span>
+              </div>
+
+              <div class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke-width="2" />
+                  <circle cx="12" cy="10" r="3" stroke-width="2" />
+                </svg>
+                <span class="contact-text">Nairobi, Kenya</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-desc">
+            <div class="profile-about">Get To Know Me</div>
+            <h3>Driven by Innovation, Powered by Code</h3>
+            <p>
+              I'm a passionate Computer Science graduate from the University of Embu with a strong focus on software engineering, cloud computing, and emerging technologies. My journey in tech has been driven by a deep desire to digitally empower society through innovative ICT solutions.
+            </p>
+            <p>
+              With hands-on experience in JavaScript, React, Python, and cloud platforms like AWS, I specialize in building scalable web applications and implementing cutting-edge solutions. I've contributed to digital transformation initiatives through internships at Winas SACCO and Adrian Telecommunications, where I enhanced network infrastructure and developed impactful digital marketing strategies.
+            </p>
+            <p>
+              Beyond coding, I'm an active member of tech communities like Google Developer Group (GDG) Embu, where I collaborate on hackathons and open-source projects. My goal is to become a highly skilled ICT professional, continuously learning and innovating to create technology-driven solutions that make a real difference.
+            </p>
+            <div class="about_cta_buttons flex justify-left items-center gap-5 mt-[20px]">
+              <a href="#contact" class="cta-primary_button" data-aos="zoom-in" data-aos-duration="300">
+                <i class="fas fa-comment-dots"></i> Let's Talk
+              </a>
+              <a href="./src/assets/WESLEY_CV.pdf" target="_blank" download class="cta-secondary_button" data-aos="zoom-in" data-aos-duration="300" data-aos-delay="200">
+                <i class="fas fa-download"></i> Download CV
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about_cards">
+          <div class="about_card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card-icon">
+              <i class="bi bi-briefcase-fill"></i>
+            </div>
+            <h3 class="card-number">3+</h3>
+            <p class="card-label">Years Experience</p>
+          </div>
+
+          <div class="about_card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card-icon">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <h3 class="card-number">10+</h3>
+            <p class="card-label">Happy Clients</p>
+          </div>
+
+          <div class="about_card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card-icon">
+              <i class="bi bi-folder-fill"></i>
+            </div>
+            <h3 class="card-number">15+</h3>
+            <p class="card-label">Projects Completed</p>
+          </div>
+
+          <div class="about_card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="card-icon">
+              <i class="bi bi-award-fill"></i>
+            </div>
+            <h3 class="card-number">5+</h3>
+            <p class="card-label">Certifications</p>
+          </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="skills">
+          <h2 class="skills_heading">My Skills</h2>
+          <h4 class="skills_sub_heading">Technologies I work with:</h4>
+          <p>
+            I've been building web applications and cloud solutions for over 3 years, working with clients to create fast, responsive, and user-friendly digital products. My expertise spans frontend development with React and JavaScript, backend development with Node.js and Python, plus cloud deployment with AWS and Azure. I specialize in crafting clean, efficient code and optimized solutions that users love.
+          </p>
+          <div class="skills-container">
+            <!-- Frontend Development -->
+            <div class="skill-category">
+              <h2 class="skill-title">Front-end Development</h2>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">HTML/CSS/SASS</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 90%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 88%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">React</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 85%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Bootstrap/Tailwind</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 82%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Backend Development -->
+            <div class="skill-category">
+              <h2 class="skill-title">Back-end Development</h2>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 75%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">MongoDB</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 80%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">SQL (Oracle)</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 78%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">RESTful APIs</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 85%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cloud & DevOps -->
+            <div class="skill-category">
+              <h2 class="skill-title">Cloud & DevOps</h2>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">AWS</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 80%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Microsoft Azure</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 75%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Git/GitHub</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 88%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Docker</span>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 70%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Networking & Other Skills -->
+            <div class="skill-category">
+              <h2 class="skill-title">Networking & Others</h2>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Network Management</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 82%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Cisco Networking</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 78%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Digital Marketing</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 85%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">MS Office Suite</span>
+                  <span class="skill-percent">92%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESUME SECTION -->
+      <section id="resume" class="resume_section flex flex-col justify-center relative mt-[50px] pt-[70px] mb-[40px] w-[90%] mx-auto">
+        <div class="about_head flex w-[100%] justify-left items-center gap-5">
+          <h1 class="AH1">Resume</h1>
+          <span class="divider h-[2px] w-[70%] mt-[10px]"></span>
+        </div>
+        <p class="AH2 self-center">My professional journey and academic background.</p>
+        
+        <div class="timeline-container">
+          <!-- Experience Column -->
+          <div class="timeline-column">
+            <h2 class="column-title">
+              <i class="bi bi-briefcase-fill"></i>
+              Work Experience
+            </h2>
+            <div class="timeline-line"></div>
+
+            <!-- Experience 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">May 2023 - August 2023</span>
+                <h3 class="timeline-title">Internship - Digital Marketing & IT</h3>
+                <p class="timeline-company">
+                  <i class="bi bi-building"></i>
+                  Winas Savings and Credit Co-Operative Society Limited
+                </p>
+                <p class="timeline-description">
+                  Developed and executed digital marketing strategies, improving social media engagement by 20%. Created digital content (blog posts, infographics, and videos) to engage target audiences effectively. Managed networking infrastructure for Sacco branches and reduced downtime by 15% through effective troubleshooting.
+                </p>
+                <div class="timeline-skills">
+                  <span class="skill-tag">Digital Marketing</span>
+                  <span class="skill-tag">Network Management</span>
+                  <span class="skill-tag">IT Governance</span>
+                  <span class="skill-tag">Content Creation</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">May 2022 - August 2022</span>
+                <h3 class="timeline-title">Attachee - Network Management</h3>
+                <p class="timeline-company">
+                  <i class="bi bi-building"></i>
+                  Adrian Telecommunications, Kenya
+                </p>
+                <p class="timeline-description">
+                  Developed proficiency in network protocols and configurations. Contributed to the creation of inventory management protocols for IT and networking resources. Assisted in troubleshooting network and hardware issues.
+                </p>
+                <div class="timeline-skills">
+                  <span class="skill-tag">Network Protocols</span>
+                  <span class="skill-tag">Troubleshooting</span>
+                  <span class="skill-tag">Inventory Management</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Volunteer Experience -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">Sept 2022 - April 2023</span>
+                <h3 class="timeline-title">Volunteer - Tech Community Member</h3>
+                <p class="timeline-company">
+                  <i class="bi bi-building"></i>
+                  Google Developer Group (GDG) Embu
+                </p>
+                <p class="timeline-description">
+                  Active member participating in hackathons, workshops, and collaborative coding sessions. Engaged in peer mentoring, open-source contributions, and participated in university and regional hackathon competitions showcasing innovative software solutions.
+                </p>
+                <div class="timeline-skills">
+                  <span class="skill-tag">Hackathons</span>
+                  <span class="skill-tag">Open Source</span>
+                  <span class="skill-tag">Collaboration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="timeline-column">
+            <h2 class="column-title">
+              <i class="bi bi-mortarboard-fill"></i>
+              Education & Certifications
+            </h2>
+            <div class="timeline-line"></div>
+
+            <!-- Education 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">Sept 2019 - Sept 2024</span>
+                <h3 class="timeline-title">Bachelor of Science in Computer Science</h3>
+                <p class="timeline-company">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  University of Embu, Kenya
+                </p>
+                <p class="timeline-description">
+                  Second Class Honours (Upper Division) - Comprehensive study in software engineering, database management, networking, cloud computing, and artificial intelligence.
+                </p>
+              </div>
+            </div>
+
+            <!-- Education 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">Jan 2015 - Nov 2018</span>
+                <h3 class="timeline-title">Kenya Certificate of Secondary Education</h3>
+                <p class="timeline-company">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  Samoei Boys Secondary School
+                </p>
+                <p class="timeline-description">
+                  Mean Grade B- (Minus). Served as Class Secretary and Journalism Club Secretary, demonstrating leadership and organizational skills.
+                </p>
+              </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">2022 - 2025</span>
+                <h3 class="timeline-title">Professional Certifications</h3>
+                <p class="timeline-description" style="margin-bottom: 12px">
+                  Completed multiple industry-recognized certifications:
+                </p>
+                <div class="timeline-skills">
+                  <span class="skill-tag">AWS Cloud Practitioner Essentials</span>
+                  <span class="skill-tag">Microsoft Azure Cloud</span>
+                  <span class="skill-tag">Cisco Networking</span>
+                  <span class="skill-tag">Google Developer Group Member</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Leadership -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-date">2023 - 2024</span>
+                <h3 class="timeline-title">Leadership Roles</h3>
+                <p class="timeline-description">
+                  Class Representative for CSC 414 (ICT and Society) at University of Embu. Led the class as a liaison between students and lecturers, coordinated meetings, and promoted teamwork and inclusive learning environment.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section class="projects flex flex-col justify-center relative mt-[50px] pt-[70px] mb-[40px] w-[90%] mx-auto" id="projects" data-aos="fade-right" data-aos-duration="500" data-aos-easing="linear">
+        <div class="proj_head flex w-[90%] mx-auto justify-center items-center gap-5 mb-[20px]">
+          <div class="divider h-[2px] w-[40%]"></div>
+          <h1 class="AH1">Projects</h1>
+          <div class="divider h-[2px] w-[40%]"></div>
+        </div>
+        <p class="PH2 self-center mb-[40px]">
+          A selection of my recent work. Want to see more?
+        </p>
+
+        <!-- Filter Tabs -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">
+            <i class="bi bi-grid-fill"></i>
+            All Projects
+          </button>
+          <button class="filter-btn" data-filter="frontend">
+            <i class="bi bi-window-stack"></i>
+            Frontend
+          </button>
+          <button class="filter-btn" data-filter="fullstack">
+            <i class="bi bi-stack"></i>
+            Full-Stack
+          </button>
+          <button class="filter-btn" data-filter="cloud">
+            <i class="bi bi-cloud-fill"></i>
+            Cloud
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: Weather App -->
+          <div class="project-card" data-category="frontend">
+            <div class="project-image">
+              <img src="./src/assets/weather-app.png" alt="Weather Application" loading="lazy" />
+              <div class="project-overlay">
+                <span class="view-text">
+                  <h3 class="project-title">Weather Application</h3>
+                  <p class="project-description">
+                    Real-time weather application providing accurate weather information for cities worldwide. Features clean UI, geolocation support, and comprehensive weather data display.
+                  </p>
+                </span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Weather Application</h3>
+              <div class="project-tech">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">HTML/CSS</span>
+                <span class="tech-tag">Weather API</span>
+                <span class="tech-tag">Responsive Design</span>
+              </div>
+              <div class="project-stats">
+                <div class="stat-item">
+                  <i class="bi bi-people-fill"></i>
+                  <span>Active Users</span>
+                </div>
+                <div class="stat-item">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <span>Global Coverage</span>
+                </div>
+              </div>
+              <div class="project-buttons">
+                <a href="https://worsley-labwes.github.io/Weather_app/" class="project-btn primary" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-box-arrow-up-right"></i>
+                  Live Demo
+                </a>
+                <a href="https://github.com/Worsley-Labwes/Weather_app" class="project-btn secondary" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: E-Commerce Platform (Placeholder) -->
+          <div class="project-card" data-category="fullstack">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="bi bi-cart-fill"></i>
+                <p>E-Commerce Platform</p>
+              </div>
+              <div class="project-overlay">
+                <span class="view-text">
+                  <h3 class="project-title">E-Commerce Platform</h3>
+                  <p class="project-description">
+                    Full-stack e-commerce solution with product management, shopping cart, user authentication, and secure payment integration.
+                  </p>
+                </span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">E-Commerce Platform</h3>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Payment Gateway</span>
+              </div>
+              <div class="project-stats">
+                <div class="stat-item">
+                  <i class="bi bi-cart-fill"></i>
+                  <span>Shopping Cart</span>
+                </div>
+                <div class="stat-item">
+                  <i class="bi bi-shield-lock-fill"></i>
+                  <span>Secure Payments</span>
+                </div>
+              </div>
+              <div class="project-buttons">
+                <a href="#contact" class="project-btn primary">
+                  <i class="bi bi-box-arrow-up-right"></i>
+                  Coming Soon
+                </a>
+                <a href="https://github.com/Worsley-Labwes" class="project-btn secondary" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Cloud Infrastructure (Placeholder) -->
+          <div class="project-card" data-category="cloud">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="bi bi-cloud-arrow-up-fill"></i>
+                <p>Cloud Deployment</p>
+              </div>
+              <div class="project-overlay">
+                <span class="view-text">
+                  <h3 class="project-title">AWS Cloud Infrastructure</h3>
+                  <p class="project-description">
+                    Scalable cloud infrastructure deployment on AWS, implementing best practices for security, monitoring, and cost optimization.
+                  </p>
+                </span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">AWS Cloud Infrastructure</h3>
+              <div class="project-tech">
+                <span class="tech-tag">AWS</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">CI/CD</span>
+                <span class="tech-tag">Monitoring</span>
+              </div>
+              <div class="project-stats">
+                <div class="stat-item">
+                  <i class="bi bi-speedometer2"></i>
+                  <span>High Performance</span>
+                </div>
+                <div class="stat-item">
+                  <i class="bi bi-shield-check"></i>
+                  <span>Secure & Scalable</span>
+                </div>
+              </div>
+              <div class="project-buttons">
+                <a href="#contact" class="project-btn primary">
+                  <i class="bi bi-box-arrow-up-right"></i>
+                  Request Demo
+                </a>
+                <a href="https://github.com/Worsley-Labwes" class="project-btn secondary" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION -->
+      <section id="services" class="section_service flex flex-col justify-center relative mt-[50px] pt-[70px] mb-[40px] w-[90%] mx-auto">
+        <div class="about_head flex w-[100%] justify-left items-center gap-5">
+          <h1 class="AH1">Services</h1>
+          <span class="divider h-[2px] w-[70%] mt-[10px]"></span>
+        </div>
+        <div class="services-header">
+          <h1 class="mb-4">
+            <span class="gradient-text">Your Vision,</span>
+            <span class="text-gray-800 dark:text-white">My Expertise.</span>
+          </h1>
+
+          <p class="subtitle">
+            Transform your ideas into reality with cutting-edge technology solutions.
+            <span class="gradient-text font-semibold">Let's build something amazing together.</span>
+            Whether you're launching a startup or scaling your business, I bring the technical expertise and creative vision to make it happen.
+          </p>
+
+          <div class="inspiration-cta">
+            <p>
+              <i class="fas fa-bolt"></i>
+              Innovation starts with a conversation. Let's create the future today.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-wrapper">
+          <div class="services-grid">
+            <article class="service-card active">
+              <div class="service-icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3>Web Development</h3>
+              <p>
+                I create responsive, high-performance web applications using modern technologies like React, JavaScript, and Python. From frontend to backend, I deliver complete solutions that meet your business needs.
+              </p>
+              <a href="/cdn-cgi/l/email-protection#6512001609001c4b0e0c150e0a170c174b0e0c15250208040c094b060a085a1610070f000611583200074521001300090a1508000b114535170a0f000611452c0b14100c171c" class="service-cta">
+                Start project
+              </a>
+              <span class="service-glow glow-purple"></span>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-cloud"></i>
+              </div>
+              <h3>Cloud Solutions</h3>
+              <p>
+                Leverage the power of cloud computing with AWS and Azure. I design, deploy, and manage scalable cloud infrastructure that grows with your business while maintaining security and cost-efficiency.
+              </p>
+              <a href="/cdn-cgi/l/email-protection#1562706679706c3b7e7c657e7a677c673b7e7c65557278747c793b767a782a6660777f7076612856797a607135467a7960617c7a7b6635567a7b6660796174617c7a7b" class="service-cta">
+                Get started
+              </a>
+              <span class="service-glow glow-cyan"></span>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <h3>Network Management</h3>
+              <p>
+                Expert network configuration, troubleshooting, and optimization. I ensure your IT infrastructure runs smoothly with minimal downtime, implementing best practices for security and performance.
+              </p>
+              <a href="/cdn-cgi/l/email-protection#abdcced8c7ced285c0c2dbc0c4d9c2d985c0c2dbebccc6cac2c785c8c4c694d8dec9c1cec8df96e5cedfdcc4d9c08be6cac5cacccec6cec5df8bf8ced9ddc2c8ced8" class="service-cta">
+                Learn more
+              </a>
+              <span class="service-glow glow-orange"></span>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-bullhorn"></i>
+              </div>
+              <h3>Digital Marketing</h3>
+              <p>
+                Boost your online presence with strategic digital marketing. I create engaging content, manage social media campaigns, and implement data-driven strategies to increase your brand visibility and engagement.
+              </p>
+              <a href="/cdn-cgi/l/email-protection#285f4d5b444d510643415843475a415a06434158684f45494144064b4745175b5d4a424d4b5c156c414f415c49440865495a434d5c41464f087b5c5a495c4d4f51" class="service-cta">
+                Let's talk
+              </a>
+              <span class="service-glow glow-pink"></span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section_contact contact flex flex-col justify-center relative mt-[50px] pt-[70px] mb-[40px] w-[90%] mx-auto">
+        <div class="proj_head flex w-[90%] mx-auto justify-center items-center gap-5 mb-[20px]">
+          <div class="divider h-[2px] w-[40%]"></div>
+          <h1 class="AH1">Contact</h1>
+          <div class="divider h-[2px] w-[40%]"></div>
+        </div>
+        <p class="self-center font-semibold">
+          Have a project in mind? Let's work together! Fill out the form and I'll get back to you within 24-48 hours.
+        </p>
+
+        <!-- Contact Grid -->
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info-card">
+            <h3>Contact Info</h3>
+            <p>
+              If you're interested in working together or have any questions, feel free to reach out. I'm always open to discussing new projects and opportunities.
+            </p>
+
+            <div class="contact-item font-semibold mt-4 mb-[30px]">
+              <div class="contact-icon">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Location</h4>
+                <p>Nairobi, Kenya</p>
+              </div>
+            </div>
+
+            <div class="contact-item font-semibold mt-4 mb-[30px]">
+              <div class="contact-icon">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Phone Number</h4>
+                <p>+254 704 237 762</p>
+              </div>
+            </div>
+
+            <div class="contact-item font-semibold mt-4 mb-[30px]">
+              <div class="contact-icon">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Email Address</h4>
+                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="215644524d44580f4a48514a4e5348530f4a485161464c40484d0f424e4c">[email&#160;protected]</a></p>
+              </div>
+            </div>
+
+            <div class="trademark flex items-center mt-10 gap-2">
+              <img src="./src/assets/logo.svg" alt="Logo" class="w-[50px] h-[50px]" loading="lazy" />
+              <span class="font-black">WESLEY KIPKORIR</span>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form">
+            <h3>Get In Touch</h3>
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name *</label>
+                  <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required />
+                  <span class="error-message" id="nameError">Please enter your name</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Your Email *</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required />
+                  <span class="error-message" id="emailError">Please enter a valid email</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" required />
+                <span class="error-message" id="subjectError">Please enter a subject</span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project..." required maxlength="1000"></textarea>
+                <div class="char-count" id="charCount">0 / 1000</div>
+                <span class="error-message" id="messageError">Please enter your message (minimum 10 characters)</span>
+              </div>
+
+              <button type="submit" class="submit-btn">
+                <span class="btn-text">Send Message</span>
+                <div class="spinner"></div>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Toast Notification -->
+      <div class="toast" id="toast">
+        <div class="toast-icon">
+          <i class="bi bi-check-circle-fill"></i>
+        </div>
+        <div class="toast-message">Message sent successfully!</div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer-bottom 
